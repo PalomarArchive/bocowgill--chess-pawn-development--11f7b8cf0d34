@@ -1,0 +1,7 @@
+PASS all 65,536 distinct board placements, 16-ply legal histories, White turn, rights and zero clock
+PASS no legal en passant or automatic ending detected by python-chess (Lean separately handles dead positions)
+PASS 25 order-permutation controls
+PASS 262,144 legal pawn-extension/reflection comparisons
+PASS abstract extremal assignment B(x,y) iff |x| >= |y| satisfies both transfer implications
+PASS abstract ceiling 39,203 and complement 26,333
+python-chess module version: 1.11.2

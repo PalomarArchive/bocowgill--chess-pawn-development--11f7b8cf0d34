@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Chess.PawnDevelopment.reachable_boards",
+    "Chess.PawnDevelopment.menu_dichotomy",
+    "Chess.PawnDevelopment.eight_pawn_policy",
+    "Chess.PawnDevelopment.general_count",
+    "Chess.PawnDevelopment.full_nonloss_count",
+    "Chess.PawnDevelopment.abstract_ceiling_sharp",
+    "Chess.PawnDevelopment.abstract_menu_characterization"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

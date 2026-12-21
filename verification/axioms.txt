@@ -1,0 +1,8 @@
+PASS 46 modules, 1895 constants including 1194 theorem constants, dependencies #[propext, Classical.choice, Quot.sound]
+'Chess.PawnDevelopment.reachable_boards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.PawnDevelopment.menu_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.PawnDevelopment.eight_pawn_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.PawnDevelopment.general_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.PawnDevelopment.full_nonloss_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.PawnDevelopment.abstract_ceiling_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.PawnDevelopment.abstract_menu_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]

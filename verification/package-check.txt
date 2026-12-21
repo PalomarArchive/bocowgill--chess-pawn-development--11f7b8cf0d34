@@ -1,0 +1,3 @@
+PASS local Markdown links, UTF-8 text and whitespace, pinned text witness files
+PASS 50 Lean files; largest 747 lines
+PASS curated size below 500 MiB

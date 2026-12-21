@@ -1,0 +1,282 @@
+{
+  "w007_manifest_sha256": "e012ebbd12f246ea85333bbeed6fef4a44e76593ef843d694d640efb60fe1fec",
+  "w008_manifest_sha256": "824cc395e8b8cd5377f331c028520c83c108420e9af86db6739de675be51705d",
+  "files": [
+    {
+      "path": "ChessPerfectPlay/Chess5154/Contact.lean",
+      "original_sha256": "3037d623142ff6594910ee770eb1c5fb7656db16f1ad8d9183392261a5b50f6b",
+      "ported_sha256": "c8928a4e0bef05b3af8ceae7bbfd9e7aa4575dc8e5fa1bdb00668c6674de9b39",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Deadline.lean",
+      "original_sha256": "8fcd2e6715997a530a4f9a489f9efd9bfb6fe92a5f0d328233c53e2d9209e691",
+      "ported_sha256": "de21a2d8261579cdd067ed2ccd9dd90d477bdb3ba38af9b9c4deef078fda89ac",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Frozen.lean",
+      "original_sha256": "8a8e517f2b2a8c8e42617424cd14e309b724deb154e1e7bfd45969414826e956",
+      "ported_sha256": "5fcbce62f999668e09bdbb38167bb57f2de85e8598c5ad8b71ddd3d144301237",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Key.lean",
+      "original_sha256": "16c6256c06682b589caac7b3dd5c65b1dd64255dca59fee1b75f30de1063c002",
+      "ported_sha256": "f5611b9c67a80101e6da711e79160c9166fa805e911b209a5209225ed4475c63",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Line.lean",
+      "original_sha256": "7ab4bdfc4d4e74430c9310d7c2b9a4b258f0667d5d11271a1ad5394b21d5a006",
+      "ported_sha256": "2efd4a645eed1ae1defcdef2180c803a083548e148576a3256718ef9a738961f",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Mask.lean",
+      "original_sha256": "9cc90940c0f2f9df6244bfeac453322705eea42b080cb5c696b075b528315a32",
+      "ported_sha256": "7eaa12e3a7191d25a90e7c33a698d0b75b7848a526d87345df8c6ed481c5febf",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Mirror.lean",
+      "original_sha256": "06dc761db8cd0c4720fbc2a0189a2127d2fc90f7281cdda0924fac3c11e77abe",
+      "ported_sha256": "061633a78ba5678fdc9411844eb51f658e13cac67eb7e164237c33347337b3ea",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/MirrorMoves.lean",
+      "original_sha256": "69f5133f0bdd72c4b1c58e861b71d68099e213bb7e7373c05fe13ac8cdd78be8",
+      "ported_sha256": "a402d652b4cc8278f36f7b78391472589ef2b4cbd6614db3d8b06c2129323834",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/MirrorPlay.lean",
+      "original_sha256": "d4038daa59f434a6c4fef36676d168e26534a0ebcaa9aa6681ccaa54d77825d2",
+      "ported_sha256": "8966398242cf9b69b4ab23aebe6e091b5717d3dbc07833ef622725b930048e5d",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Moves.lean",
+      "original_sha256": "5da6bb144cd1abb1e4d84fa76a182bdab01f467e1aff83f8273b5fb24df46ac0",
+      "ported_sha256": "6036476a4627f3ce6719e1ca89d819518b21809aabe7396a21589571045314b0",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Opening.lean",
+      "original_sha256": "4f535ea1fbeff13e53a9fb54e5d286942b057830e8c0c9cd4dd3fdba87d2662f",
+      "ported_sha256": "da5a027782c7e15ed027665d5c8bf091252ff2a6f2f6af74c4e33df0cd131826",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Optimal.lean",
+      "original_sha256": "53607b283826301a4931d526e07e5fd126ba69888e1b0c6820a00e43e2983ebe",
+      "ported_sha256": "929e6be2af8812665395c5d2ee865bb2bc87f19ec01a8875622d04902231723a",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Play.lean",
+      "original_sha256": "e5e7219bdc118ec6e88be85586dd8751e9cfcbb77de42c54f74d81c1e0501a57",
+      "ported_sha256": "b6c2903436dafac5b7eebd5a615900c947d1b490e27f9dddc303fb9faeeefbf0",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Policy.lean",
+      "original_sha256": "a4e89c66068173287a033e527100338f465ebcab55f56d3c8435d274052f4f4a",
+      "ported_sha256": "e6c4059d6132789589e61078a5429e6c7609cb733e448fbfbeb922b52adf59d9",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Prefix.lean",
+      "original_sha256": "3547338df518f069a0a7afffc1e35590cca6f189c00cb875be9aa26c16efbb4a",
+      "ported_sha256": "4979a05c960c4ab86b4485b359994e3bb9a8000807f2a8f7120ad5140dce0f7b",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Progress.lean",
+      "original_sha256": "105b19184eeadff4e36e375542f83b7eb7fe669d2ad0698882e410a7a2d8dfe7",
+      "ported_sha256": "6f8a8ed4a0ea2c5d0e54aecff9be7d256cf2312772ff9fea095a426309250209",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Recall.lean",
+      "original_sha256": "2c21d2a13680df1db3091fd2a52198175af8aa2a19e5c5ab6682d4b3f056792a",
+      "ported_sha256": "f0fa3f8df454a7a8869cb4ce4e84808dd4b84f46e277e3c9186df50513713281",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Reduction.lean",
+      "original_sha256": "705bc4262c46c71fed890454c08a3decaee10b6f7cda4b289bfe69f8bdf97c93",
+      "ported_sha256": "68574e45784ee8dbf8774a9b88ba3f6790cd40b2ed6439680f0b4a1724f885c7",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Replies.lean",
+      "original_sha256": "8e756d17d6380b3bfbdd380752008091c1f352de29d69cc4bcbfe524b08c985c",
+      "ported_sha256": "cc734202a3c0e8e46deff8e86e31d5b7c577aa6d033a17be3a0d343dc0a8a815",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Reset.lean",
+      "original_sha256": "ba71784972981ff8902b8a99fb8702082795910180a1415d6702a3fce72357d1",
+      "ported_sha256": "4f849d85e4397675544692816b135265ff48c5ec514e3c0cde8ed8dd4e18d482",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Sanctuary.lean",
+      "original_sha256": "4d0d71a6019de2d0df29c7452f01926045838c317b46b67c4d6e7e01676767bb",
+      "ported_sha256": "35a5f80f9fa29210fdb887639ad857fec8a4e7a5ae70def7e3662774b2ef0a23",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Score.lean",
+      "original_sha256": "ec72b1f76c77ac1c3b1f5170b8140ab61b8548c60a29a3841c2d5360436f212f",
+      "ported_sha256": "80d2c0f99a926b81905e0a473c86b194d8a4aacdc48f9683def33291c7e66c7a",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Search.lean",
+      "original_sha256": "7d1fa363a95be7ceca04e1665b6e573c026cc8999d473e024a7b4fbb507fca2a",
+      "ported_sha256": "d31bb7c2521f6201298af4c45279f2616d055e43b57d6a266f2244592f98dc4f",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Shelter.lean",
+      "original_sha256": "98164fa17bb3160317d5e33d4820190e0c11b7efbf514152ff67b5c61626e210",
+      "ported_sha256": "dd03942c31764f73aebbb048378e8ba5823d8ab300843a06c1149dc4e9543d9b",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Spacing.lean",
+      "original_sha256": "5c8386006eb65180ba22d3097ea4e4a46a81a0965a4251a55a05bbcc8a4aa830",
+      "ported_sha256": "c09be6db21db324c8fa73aad888924b79e85d57aa29bc769539f4cce4c28a1f9",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Table.lean",
+      "original_sha256": "dd649e952e221b774bb760f90cb9dbe446c37a629adde1285868b1a2adb71212",
+      "ported_sha256": "65ab12074422ba9e38c55ec43c4a6f580c01f828292af9484ac91d37bcd42b6d",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Tempo.lean",
+      "original_sha256": "de2ad8f113e1490f4644ec38c6aa5a93b9df86a074307100f33f3313bfa9be22",
+      "ported_sha256": "e1de6f3b60fd042302c92b41855557002ed0e5097cc32483e709ad63e07582ee",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Threat.lean",
+      "original_sha256": "d5335bcbceeea0df760bbc1178c9d532d90c9b20751f225798c1932d9fb38148",
+      "ported_sha256": "64f9464f62c70551336aaeff1d2226c18c3fa77986afa480caa4d785b6a5e273",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Uniform.lean",
+      "original_sha256": "d2723c1e126ef99884b6844f55c4f725e6cf47c3b70ddd81ce2f0d4cb65ee442",
+      "ported_sha256": "bdef995a0be434a5b1bebe4d10ddbfc4718868eee1e3f3dae8ff7a39f52ab0fc",
+      "method": "exact prior chess-lost-wins port"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Capacity.lean",
+      "original_sha256": "0b3abdfd3ccaf6d150eba067a8d46e580cddefc0297db0cd6fb02f01b2e28342",
+      "ported_sha256": "74d24e5acfc21aad22934756164c1f468fb5cb73081154a2f284c73213d47a44",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Cooperation.lean",
+      "original_sha256": "a0ea464947eaf89344f8a6eaed4ec3a0bb0a24c879fa3a60a0f2b6db7ba93f53",
+      "ported_sha256": "998ae03572faf1109ff68679e387d6f6ecf0b55194ffd1bd9352776b8fa791b8",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Degree.lean",
+      "original_sha256": "bc73eda260d73c2ff6b17239287729c4274824f04bf2ec9664e9a78edf3d70fe",
+      "ported_sha256": "3eef81088c84b59c9b15c8357ec9bdb9f5848a68a61b841ad291fb4ec58994da",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/FileBook.lean",
+      "original_sha256": "5cfa06312684f403cc1186fe2b1297e43bc5013c4e891ea0aae5e35b37454743",
+      "ported_sha256": "a091b0a3394b85b2cd7843cf28409f88669d3e7b723005ed4489440ddbd197e3",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/FileMenu.lean",
+      "original_sha256": "e01529aeee6f68089451f7ec808e53f447c47c2751c35fc46fe902434e5c6ab5",
+      "ported_sha256": "ec04a0731e28443567dfb193392163d9b8ea1b2f94bded71a59caa1e5336158a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/HelpMate.lean",
+      "original_sha256": "141111db448d8bf87d7db9930e42187fc1e99605c20886dda14c6811ec21f90f",
+      "ported_sha256": "8fd84d71c4c50efb3021732cb5bfa09228a2509994cccc2799fa5d7c4e9fd9c7",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Hop.lean",
+      "original_sha256": "af8a16702c8d810f6b26decf527031fe1cd5858ccec22a1027c5f9132ad40782",
+      "ported_sha256": "f47190cfdbb1d1b09d97ead97ec1833a7b920fb53c1a0335c3d77a18e1c4524a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/JoinMiddle.lean",
+      "original_sha256": "83291086af0cc7cd0401ec86ca9ba4a5b1c97122c9e520c99cb1f71ce9b68d42",
+      "ported_sha256": "f88759fc65e2e2c34c231051060b12bcd9455edd61dfa2668f505bc2957597ca",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Menus.lean",
+      "original_sha256": "31beac52064d7d11f961956136ba1c5b8f3b83f0856c58911bfcbcd7f05af4bc",
+      "ported_sha256": "43e91172131fe11568117c266f336f11d21ba0651bffc8fc00ad544428975fcd",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/PawnTheorem.lean",
+      "original_sha256": "3805582ec9c9de2de3a07a6da1aed0f3da95b9035f3c0db9ab11db0b6ef3c58b",
+      "ported_sha256": "736cc1b80dfd1e23de93eeeba47aa6a80d81d78cb0e997c7c488cd650f3b975e",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Pawns.lean",
+      "original_sha256": "bb501e75ee3b04df5c2fa24c5b0ab6547bf075481e048daa8d737d2d59870555",
+      "ported_sha256": "0a8b3def9962d4a8a8caa0fc4b97372c7f10573dbd415ca4fa21384a44a681fd",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Penalty.lean",
+      "original_sha256": "31d537b3726046e9c065ca95c9a4b47660a98e5bad49a8d0e91925b1a0b8712b",
+      "ported_sha256": "438b45085f3a23a67ab8b0cfde7b7fbad28dab0fd6a9fb8b50455600b1be9d06",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/RankMove.lean",
+      "original_sha256": "8dd0c25b49159d2160d8a72d459dbbd77c8d3a04c8f4fa87789c71d3bdfe40c9",
+      "ported_sha256": "31e872ae9ecc4acc48ebf360a3c18957ea6dcfe36fb29fdfd5b78eb37b5e5e57",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Ranks.lean",
+      "original_sha256": "0c33768a7532ef9da8a5363b6513f490a97df8829c9d42ba47ecf2bf1810780f",
+      "ported_sha256": "2be6abda422af951e75ccec048a6ff7c766a3ba7f7f8b226d339a49aab4bf681",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/Schedule.lean",
+      "original_sha256": "2f81e0e7070e8df575557dc779b37fd10eff871be8f8b6cfe3a965f6d940fab4",
+      "ported_sha256": "7acd00d6902d89c700eb3ef25c243390529bd4064cc614ea40524182f768a685",
+      "method": "module visibility and deprecated aliases"
+    }
+  ],
+  "new_modules": [
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/PawnStatements.lean",
+      "sha256": "c133e20fa002f9408b5318030a6e8accd6f70629a3028ae908ad5a90792468b8",
+      "method": "Standalone presentation and proved exact consequences"
+    },
+    {
+      "path": "ChessPerfectPlay/StrategyTransfer/PawnPublication.lean",
+      "sha256": "fc78b5317546e83cbee50221d1bf8244e01a401e6db70076e2c254f2d1e1c5fa",
+      "method": "Standalone presentation and proved exact consequences"
+    }
+  ]
+}

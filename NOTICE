@@ -1,0 +1,9 @@
+Pawn development and strategy transfer in ordinary chess
+Copyright 2026 Bo Cowgill
+
+Distributed under Apache-2.0. Chess5154/Frozen.lean retains the
+Formal Conjectures Authors' original copyright notice. The proofs
+carry forward W007 and W008 source with recorded hashes and Lean
+4.35 compatibility changes. The prior chess strategy-stealing work
+of Andrew Buchanan and the published one-file puzzle by PkT are
+credited in novelty-audit.md and research-note.md.

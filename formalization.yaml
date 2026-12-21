@@ -1,0 +1,191 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Pawn development and strategy transfer in ordinary chess
+  description: Select k files of the orthodox chess board and two arbitrary orders. Both sides advance each selected
+    pawn once, independently choosing a subset of files for double advances. For any proper subset U, if Black’s
+    doubles must be U enlarged by one file, White either guarantees nonloss using U or wins against the entire reply
+    menu using one particular enlargement of U. The White choice is independent of both orders, with a legal strategy
+    per White order and a legal opponent realizing every menu member and order. Among 4^k distinct reachable boards
+    at clock zero, at most (4^k + binom(2k,k))/2 admit a forced Black win, for any two orders. For all eight files
+    this gives at most 39,203 Black wins and at least 26,333 White nonloss entries. The abstract transfer law has
+    a sharp ceiling and an exact criterion for menus with a safe row. The full-history game includes optional and
+    automatic draw rules. The unrestricted initial value is open.
+  authors:
+  - Bo Cowgill
+  responsible_maintainers:
+  - Bo Cowgill
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - cs.GT
+  - cs.LO
+  - cs.DM
+  - econ.TH
+  msc2020:
+  - 91A46
+  - 91A05
+  - 91A43
+  - 91A50
+  - 05C57
+  - 05C30
+  - 68Q60
+sources:
+- title: Pawn development and strategy transfer in ordinary chess
+  authors:
+  - Bo Cowgill
+  type: original-proof
+  relationship: other
+  location: research-note.md and source-provenance.json
+  note: Standalone results from W008 with W007 full-history foundations and exact presentation consequences. The
+    exact priority of the multi-file results remains unconfirmed.
+- title: A chess mathematics original contribution
+  authors:
+  - Andrew Buchanan
+  type: paper
+  relationship: background
+  id: https://feenschach.de/IHV/F2015-16.pdf#page=24
+  location: feenschach 214, volume XXIV, July–August 2015, pp. 178–180
+  note: Publisher index and author’s account establish antecedent strategy-stealing counts. Full article unavailable
+    for this review.
+- title: A chess question of W.T. Tutte (answer)
+  authors:
+  - Andrew Buchanan
+  type: web post
+  relationship: background
+  id: https://mathoverflow.net/a/226893
+  location: December 2015 answer 226893
+  note: Author’s report of bounds 6/25 and 304/400 on different opening populations.
+- title: A game-theoretic chess puzzle -- Proof verification
+  authors:
+  - PkT
+  - Ross Millikan (discussion)
+  type: web post
+  relationship: background
+  id: https://math.stackexchange.com/questions/3107055/a-game-theoretic-chess-puzzle-proof-verification
+  note: The restricted 1...e5 example already uses the one-file pawn tempo and role exchange. Comments address en
+    passant and castling.
+- title: Programming a Computer for Playing Chess
+  authors:
+  - Claude E. Shannon
+  type: paper
+  relationship: background
+  id: https://fermatslibrary.com/s/programming-a-computer-for-playing-chess
+  location: 1950, Section 1
+  note: Classic chess trichotomy discussion and strategy-stealing argument for a variant that allows passing.
+- title: Strategy-Stealing is Non-Constructive
+  authors:
+  - Greg Bodwin
+  - Ofer Grossman
+  type: paper
+  relationship: background
+  id: https://arxiv.org/abs/1911.06907
+  note: Computational hardness of finding strategy-stealing moves in particular other families.
+- title: FIDE Laws of Chess (2023)
+  authors:
+  - FIDE
+  type: rules
+  relationship: background
+  id: https://handbook.fide.com/chapter/E012023
+  location: Articles 3, 5, 9.2, 9.3 and 9.6
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/pull/5216
+  relationship: builds-on
+  note: Uses the frozen chess definitions extracted at revision a570f2e4e3d46b70799ce468c28a3bb333984a13.
+status:
+  scope: The opening guarantee ranges over all legal opponents whose play against the chosen White plan follows
+    the specified nonempty menu. The continuation strategy uses existence of optimal play. The counting targets
+    concern pairs of subsets and reachable histories for arbitrary fixed orders, with White nonloss including possible
+    White wins. The sharpness and menu characterization targets apply to the abstract comparison law. The original
+    chess conjecture remains open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Chess.PawnDevelopment.reachable_boards
+    file: ChessPerfectPlay/StrategyTransfer/PawnPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.PawnDevelopment.menu_dichotomy
+    file: ChessPerfectPlay/StrategyTransfer/PawnPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.PawnDevelopment.eight_pawn_policy
+    file: ChessPerfectPlay/StrategyTransfer/PawnPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.PawnDevelopment.general_count
+    file: ChessPerfectPlay/StrategyTransfer/PawnPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.PawnDevelopment.full_nonloss_count
+    file: ChessPerfectPlay/StrategyTransfer/PawnPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.PawnDevelopment.abstract_ceiling_sharp
+    file: ChessPerfectPlay/StrategyTransfer/PawnPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.PawnDevelopment.abstract_menu_characterization
+    file: ChessPerfectPlay/StrategyTransfer/PawnPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Codex was used in the Lean formalization, source port, theorem presentation and verification.
+  notes: Local solution build, complete axiom audit, finite independent board replay, exact Comparator comparison,
+    and three-kernel proof replay are recorded in verification/REPORT.md.
+fidelity:
+  divergences: 29 W007 modules are byte-identical to their previous compatible ports. Fifteen W008 modules receive
+    the recorded module visibility and compatibility changes. Two presentation modules state and derive the public
+    targets with a direct deployment description and explicit nonvacuity and complement-count corollaries. The self-contained
+    Challenge imports Mathlib only. See source-provenance.json.
+review:
+  status: self-assessed
+  reviewers:
+  - OpenAI Codex (local self-assessment)
+  notes: Local verification and novelty check completed. Earlier related publications do not confer review of this
+    package. Author review of the exact result remains to be confirmed. Full 2015 magazine article unavailable.
+acknowledgements: We acknowledge Andrew Buchanan’s earlier chess counting work, the earlier one-file puzzle by PkT,
+  and the Formal Conjectures, Lean and Mathlib contributors.

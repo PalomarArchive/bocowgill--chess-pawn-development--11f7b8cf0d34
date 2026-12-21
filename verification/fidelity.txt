@@ -1,0 +1,3 @@
+7 exact targets, 747 lines, 29085 bytes
+PASS 44 inherited modules and two presentation modules; exact import closure and Challenge limits
+PASS original W007/W008 inventories, 29 exact prior ports and 15 regenerated module-system ports
