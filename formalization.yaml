@@ -182,10 +182,12 @@ fidelity:
     targets with a direct deployment description and explicit nonvacuity and complement-count corollaries. The self-contained
     Challenge imports Mathlib only. See source-provenance.json.
 review:
-  status: self-assessed
+  status: author-reviewed
   reviewers:
+  - Bo Cowgill (responsible author and maintainer)
   - OpenAI Codex (local self-assessment)
-  notes: Local verification and novelty check completed. Earlier related publications do not confer review of this
-    package. Author review of the exact result remains to be confirmed. Full 2015 magazine article unavailable.
+  notes: Bo Cowgill confirmed his review of the pawn-development result and his responsibility as author and maintainer.
+    The local proof verification and novelty check are complete. This author review covers the standalone result.
+    The full 2015 magazine article remains unavailable for comparison.
 acknowledgements: We acknowledge Andrew Buchanan’s earlier chess counting work, the earlier one-file puzzle by PkT,
   and the Formal Conjectures, Lean and Mathlib contributors.

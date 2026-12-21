@@ -1,4 +1,4 @@
-Local working directory: /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//chess-pawn-development-comparator.5L2hTE
+Local working directory: <TEMP>/chess-pawn-development-comparator.5L2hTE
 ✔ [9091/9094] Built ChessPerfectPlay.StrategyTransfer.PawnStatements (1.8s)
 ✔ [9092/9094] Built ChessPerfectPlay.StrategyTransfer.PawnPublication (1.9s)
 ✔ [9093/9094] Built Solution (1.8s)
@@ -12,8 +12,8 @@ warning: Challenge.lean:732:8: declaration uses `sorry`
 warning: Challenge.lean:737:8: declaration uses `sorry`
 warning: Challenge.lean:742:8: declaration uses `sorry`
 Build completed successfully (9048 jobs).
-df358d0bc5cdb481e13773ad56c7c11f7e76fd37bfcfee68f9ee71dde03978af  /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//chess-pawn-development-comparator.5L2hTE/challenge.ndjson
-882579459749b354f4148b3554efba863805d3b75fc9837d5ccae5a1377dd5a3  /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//chess-pawn-development-comparator.5L2hTE/solution.ndjson
+df358d0bc5cdb481e13773ad56c7c11f7e76fd37bfcfee68f9ee71dde03978af  <TEMP>/chess-pawn-development-comparator.5L2hTE/challenge.ndjson
+882579459749b354f4148b3554efba863805d3b75fc9837d5ccae5a1377dd5a3  <TEMP>/chess-pawn-development-comparator.5L2hTE/solution.ndjson
 WARNING: Sandbox disabled, this run is not trustworthy.
 Running con-ron kernel on solution
 con-ron: parse done: 7735 fold records — the file's 7734, 1 built-in prelude records synthesised; store 723826 expression, 177 level, 53485 name nodes t=0.112s (parse 0.112s)

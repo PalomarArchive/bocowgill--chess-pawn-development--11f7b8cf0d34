@@ -1,8 +1,8 @@
 # Standalone verification report
 
-Prepared 21 December 2026 for the proposed repository
-`bocowgill/chess-pawn-development`. The package is local and awaits
-the responsible author's review before publication.
+Prepared 21 December 2026 for the standalone repository
+`bocowgill/chess-pawn-development`. The responsible author confirmed
+review and authorized GitHub publication.
 
 ## Compared declarations
 
@@ -79,4 +79,5 @@ in [source-provenance.json](../source-provenance.json).
 The verified proof sources and complete package are SHA-256 bound by
 `verification/verified-proof.sha256` and
 `verification/final-package.sha256`.
-Metadata remains self-assessed pending author review.
+Metadata is author-reviewed. Bo Cowgill confirmed his review of this
+standalone result and his responsibility as author and maintainer.
