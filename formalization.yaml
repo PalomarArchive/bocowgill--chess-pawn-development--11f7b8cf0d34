@@ -32,14 +32,6 @@ classification:
   - 05C30
   - 68Q60
 sources:
-- title: Pawn development and strategy transfer in ordinary chess
-  authors:
-  - Bo Cowgill
-  type: original-proof
-  relationship: other
-  location: research-note.md and source-provenance.json
-  note: Standalone results from W008 with W007 full-history foundations and exact presentation consequences. The
-    exact priority of the multi-file results remains unconfirmed.
 - title: A chess mathematics original contribution
   authors:
   - Andrew Buchanan
@@ -62,10 +54,13 @@ sources:
   - PkT
   - Ross Millikan (discussion)
   type: web post
-  relationship: background
+  relationship: adapts
   id: https://math.stackexchange.com/questions/3107055/a-game-theoretic-chess-puzzle-proof-verification
-  note: The restricted 1...e5 example already uses the one-file pawn tempo and role exchange. Comments address en
-    passant and castling.
+  note: The restricted 1...e5 example supplies the one-file pawn tempo and role-exchange argument underlying the
+    k=1 case of the menu theorem. The standalone formalization extends that argument to multi-file subset menus
+    and arbitrary file orders, with full-history proofs, counting bounds and abstract sharpness and menu criteria.
+    Comments on the puzzle address en passant and castling. The exact priority of the multi-file extensions remains
+    unconfirmed. See research-note.md and novelty-audit.md.
 - title: Programming a Computer for Playing Chess
   authors:
   - Claude E. Shannon
@@ -93,6 +88,14 @@ related_formalizations:
 - id: https://github.com/google-deepmind/formal-conjectures/pull/5216
   relationship: builds-on
   note: Uses the frozen chess definitions extracted at revision a570f2e4e3d46b70799ce468c28a3bb333984a13.
+- id: urn:sha256:e012ebbd12f246ea85333bbeed6fef4a44e76593ef843d694d640efb60fe1fec
+  relationship: adapts
+  note: Preserved W007 source inventory. The package ports 29 modules providing the full-history chess foundations.
+    Exact source hashes are recorded in source-provenance.json.
+- id: urn:sha256:824cc395e8b8cd5377f331c028520c83c108420e9af86db6739de675be51705d
+  relationship: adapts
+  note: Preserved W008 source inventory. The package ports 15 modules and adds two exact presentation modules for
+    the pawn-menu guarantee, counting bounds and abstract transfer results. See source-provenance.json.
 status:
   scope: The opening guarantee ranges over all legal opponents whose play against the chosen White plan follows
     the specified nonempty menu. The continuation strategy uses existence of optimal play. The counting targets
